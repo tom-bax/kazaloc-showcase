@@ -3,7 +3,7 @@
 Multi-tenant rental management SaaS for small landlords, built for shared housing (colocation)
 in France and its overseas regions. Started in La Réunion.
 
-**Live:** [kazaloc.fr](https://www.kazaloc.fr) · Paid plans with a 14-day free trial · First customer: a landlord managing 6 properties / 13 units
+**Live:** [kazaloc.fr](https://www.kazaloc.fr) · Paid plans with a 14-day free trial · First paying customer: a landlord managing 6 properties / 13 units
 
 > This repository is a showcase. The product source code stays private because it is a commercial product.
 > The app is in French. Happy to walk through the code in an interview.
